@@ -1,6 +1,6 @@
 # Nasif Hasan Kabbo — Portfolio
 
-Portfolio of **Nasif Hasan Kabbo** — Junior Software Developer at Zavino, equal Co-Founder & Co-Owner of Ankab.org with Afia Antara, and CSE student at North South University.
+Portfolio of **Nasif Hasan Kabbo** — Software Developer, equal Co-Founder & Co-Owner of Ankab.org with Afia Antara, and CSE student at North South University.
 
 **Live:** https://kennhk.github.io/nasifportfolio/
 
